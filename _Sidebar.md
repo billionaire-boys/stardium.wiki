@@ -12,3 +12,8 @@
 - [깃 플로우](https://github.com/billionaire-boys/stardium/wiki/%EA%B9%83-%ED%94%8C%EB%A1%9C%EC%9A%B0)
 
 ## 회의록
+- [20191126 첫 회의](https://github.com/billionaire-boys/stardium/wiki/20191126-%EC%B2%AB-%ED%9A%8C%EC%9D%98)
+- [20191127 회의](https://github.com/billionaire-boys/stardium/wiki/20191127-%ED%9A%8C%EC%9D%98)
+- [20191128 회의](https://github.com/billionaire-boys/stardium/wiki/20191128-%ED%9A%8C%EC%9D%98)
+- [20191202 회의](https://github.com/billionaire-boys/stardium/wiki/20191202-%ED%9A%8C%EC%9D%98)
+- [20191203 팀 리뷰](https://github.com/billionaire-boys/stardium/wiki/20191203--%EA%B8%B0%EB%8A%A5-)%ED%9A%8C%EC%9D%98)
