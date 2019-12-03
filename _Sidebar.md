@@ -5,7 +5,6 @@
 
 ## 기술스택
 - [UI 라이브러리](https://github.com/billionaire-boys/stardium/wiki/UI-%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC)
-- [서버 환경](https://github.com/billionaire-boys/stardium/wiki/%EC%84%9C%EB%B2%84-%ED%99%98%EA%B2%BD)
 - [CI 구성](https://github.com/billionaire-boys/stardium/wiki/CI-%EA%B5%AC%EC%84%B1)
 
 ## 팀 문화
