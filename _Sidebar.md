@@ -11,6 +11,7 @@
 - [팀 문화](https://github.com/billionaire-boys/stardium/wiki/%EB%AC%B8%ED%99%94)
 - [깃 플로우](https://github.com/billionaire-boys/stardium/wiki/%EA%B9%83-%ED%94%8C%EB%A1%9C%EC%9A%B0)
 - [프로젝트 관리](https://github.com/billionaire-boys/stardium/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B4%80%EB%A6%AC)
+- [PR 빌드 체크](https://github.com/billionaire-boys/stardium/wiki/PR-%EB%82%B4%EC%9A%A9-%EB%B9%8C%EB%93%9C-%EC%B2%B4%ED%81%AC-%EC%9E%90%EB%8F%99%ED%99%94)
 
 ## 회의록
 - [20191126 첫 회의](https://github.com/billionaire-boys/stardium/wiki/20191126-%EC%B2%AB-%ED%9A%8C%EC%9D%98)
