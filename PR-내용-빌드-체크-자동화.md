@@ -34,11 +34,11 @@ jobs:
 ## Branch Setting
 브랜치 보호 설정으로, 모든 PR에 대해 특정 작업을 수행하게 할 수 있다.  
 프로젝트 레포에서 Setting -> Branch 탭  
-[add rule](https://user-images.githubusercontent.com/40727649/70203831-9f4b4c00-1761-11ea-85f5-6b838df24c0b.png)
+![add rule](https://user-images.githubusercontent.com/40727649/70203831-9f4b4c00-1761-11ea-85f5-6b838df24c0b.png)
 
 구성한 github actions를 등록한다.
-[check](https://user-images.githubusercontent.com/40727649/70203884-cdc92700-1761-11ea-93a9-4da950f4d1a1.png)
+![check](https://user-images.githubusercontent.com/40727649/70203884-cdc92700-1761-11ea-93a9-4da950f4d1a1.png)
 
 ## PR 체크
 빌드가 실패하는 PR은 다음과 같이 표시된다.
-[fail](https://user-images.githubusercontent.com/40727649/70204029-4e882300-1762-11ea-8638-7190998748c6.png)
+![fail](https://user-images.githubusercontent.com/40727649/70204029-4e882300-1762-11ea-8638-7190998748c6.png)
