@@ -21,4 +21,4 @@
 - [20191203 팀 리뷰](https://github.com/billionaire-boys/stardium/wiki/20191203-%ED%8C%80-%EB%A6%AC%EB%B7%B0)
 
 ## 회고
-
+- [20191206 1주차 회고](https://github.com/billionaire-boys/stardium/wiki/2019-12-06-1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
