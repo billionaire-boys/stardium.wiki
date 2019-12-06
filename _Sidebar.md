@@ -19,3 +19,6 @@
 - [20191128 회의](https://github.com/billionaire-boys/stardium/wiki/20191128-%ED%9A%8C%EC%9D%98)
 - [20191202 회의](https://github.com/billionaire-boys/stardium/wiki/20191202-%ED%9A%8C%EC%9D%98)
 - [20191203 팀 리뷰](https://github.com/billionaire-boys/stardium/wiki/20191203-%ED%8C%80-%EB%A6%AC%EB%B7%B0)
+
+## 회고
+
