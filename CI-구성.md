@@ -29,7 +29,7 @@ apt-get install -y openjdk-11-jdk-headless mysql-server jenkins
 젠킨스는 사용자가 해야 할 작업을 대신 해준다. 배포를 위한 팀원들의 수작업을 대신 해줄 수 있다. 작업(job)과 빌드유발(trigger)를 정의하면 jenkins가 이벤트 발생 시 작업을 실행한다.  
 
 젠킨스는 다음과 같이 구성했다.  
-trigger : `github webhooks`로 프로젝트 레포에 푸시할 때.
+trigger : `github webhooks`로 프로젝트 레포에 푸시할 때.  
 job : 프로젝트 디렉토리의 `deploy.sh`를 실행하는 것으로 구성했다.
 
 ## Step
@@ -39,7 +39,7 @@ job : 프로젝트 디렉토리의 `deploy.sh`를 실행하는 것으로 구성�
 sudo vim /etc/sysconfig/jenkins`
 ```
 ### 권한 설정
-젠킨스는 유저와 다른 계정으로 명령을 수행한다. EC2 우분투에 ssh로 접속하면 `ubuntu`유저로 로그인된다. 젠킨스는 `jenkins` 계정으로 명령을 수행한다. 
+젠킨스는 유저와 다른 계정으로 명령을 수행한다. EC2 우분투에 ssh로 접속하면 `ubuntu`유저로 로그인된다. 젠킨스는 `jenkins` 계정으로 명령을 수행한다.  
 `jenkins` 유저가 sudo 명령을 실행하려면 권한이 필요하다. jenkins 유저에게 sudo 권한을 주는 것이 바람직하진 않다. 그러나 빠르고 간단하게 CI 환경을 구성할 수 있고, 문제 소지가 있는 명령을 수행하지 않으므로 sudo 권한을 부여한다.
 ```bash
 blah blah
