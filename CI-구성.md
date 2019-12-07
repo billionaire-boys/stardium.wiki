@@ -11,7 +11,9 @@
 
 # EC2
 인스턴스 이름 : `EC2-STARDIUM`
+
 키 페어 : `key-stardium.pem`
+
 OS : Ubuntu 18.04
 ## 구성
 ```bash
