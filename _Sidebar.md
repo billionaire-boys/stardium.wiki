@@ -27,3 +27,4 @@
 
 ## 회고
 - [20191206 1주차 회고](https://github.com/billionaire-boys/stardium/wiki/2019-12-06-1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
+- [20191213 2주차 회고](https://github.com/billionaire-boys/stardium/wiki/2019-12-06-1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
