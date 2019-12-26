@@ -4,7 +4,7 @@
 - [기능 목록](https://github.com/billionaire-boys/stardium/wiki/%EA%B8%B0%EB%8A%A5-%EB%AA%A9%EB%A1%9D)
 
 ## 기술스택
-- [UI 라이브러리](https://github.com/billionaire-boys/stardium/wiki/UI-%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC)
+- [프론트엔드](https://github.com/billionaire-boys/stardium/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C)
 - [CI 구성](https://github.com/billionaire-boys/stardium/wiki/CI-%EA%B5%AC%EC%84%B1)
 - [Kakao Map API](https://github.com/billionaire-boys/stardium/wiki/Kakao-Map-API-%EC%82%AC%EC%9A%A9%EB%B2%95)
 - [Daum Post API](https://github.com/billionaire-boys/stardium/wiki/Daum-Post-APi-%EC%82%AC%EC%9A%A9%EB%B2%95)
