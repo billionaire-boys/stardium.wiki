@@ -8,6 +8,7 @@
 - [CI 구성](https://github.com/billionaire-boys/stardium/wiki/CI-%EA%B5%AC%EC%84%B1)
 - [Kakao Map API](https://github.com/billionaire-boys/stardium/wiki/Kakao-Map-API-%EC%82%AC%EC%9A%A9%EB%B2%95)
 - [Daum Post API](https://github.com/billionaire-boys/stardium/wiki/Daum-Post-APi-%EC%82%AC%EC%9A%A9%EB%B2%95)
+- [서비스 아키텍쳐 구조](https://github.com/billionaire-boys/stardium/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%95%84%ED%82%A4%ED%85%8D%EC%B3%90-%EA%B5%AC%EC%A1%B0)
 
 ## 팀 문화
 - [팀 문화](https://github.com/billionaire-boys/stardium/wiki/%EB%AC%B8%ED%99%94)
