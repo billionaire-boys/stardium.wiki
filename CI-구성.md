@@ -1,13 +1,13 @@
 # 목표
-- 배포, 빌드에 신경쓰지 않고 개발에 집중한다.
-- 빌드 실패나 테스트 실패를 감지한다.
-- 코드 퀄리티 기준을 준수한다.
+- 배포를 자동화하여 빌드에 신경쓰지 않고 개발에 집중한다.
+- 빌드 실패나 테스트 실패를 감지하여 알려준다.
+- 최소한의 코드 퀄리티 기준을 준수한다.
 
 # 스택
-- EC2 t2.medium
-- jenkins
-- github webhooks
-- shell script
+- AWS EC2 (t2.medium)
+- Jenkins
+- Github Webhooks
+- Shell script
 
 # EC2
 인스턴스 이름 : `EC2-STARDIUM`
@@ -65,5 +65,3 @@ $APP_DIR/deploy.sh
 [공식문서](https://developer.github.com/webhooks/)
 
 ## deploy.sh
-
-
