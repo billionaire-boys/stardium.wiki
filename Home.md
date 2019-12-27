@@ -1,5 +1,7 @@
 # Stardium 프로젝트
 
+http://stardium.kro.kr/
+
 ## 소개
 
 Stardium은 농구를 좋아하는 개인이 서로 원하는 시간과 장소에 모여 쉽게 농구를 할 수 있게 도와주는 서비스입니다.
