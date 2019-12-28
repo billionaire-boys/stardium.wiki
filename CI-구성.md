@@ -47,6 +47,7 @@ sudo vim /etc/sysconfig/jenkins`
 ```bash
 sudo vim /etc/sudoers
 ```
+```
 # User privilege specification
 root    ALL=(ALL:ALL) ALL
 jenkins ALL=(ALL:ALL) NOPASSWD: ALL
