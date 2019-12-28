@@ -40,10 +40,25 @@ sudo vim /etc/sysconfig/jenkins`
 ```
 ### 권한 설정
 젠킨스는 유저와 다른 계정으로 명령을 수행한다. EC2 우분투에 ssh로 접속하면 `ubuntu`유저로 로그인된다. 젠킨스는 `jenkins` 계정으로 명령을 수행한다.  
-`jenkins` 유저가 sudo 명령을 실행하려면 권한이 필요하다. jenkins 유저에게 sudo 권한을 주는 것이 바람직하진 않다. 그러나 빠르고 간단하게 CI 환경을 구성할 수 있고, 문제 소지가 있는 명령을 수행하지 않으므로 sudo 권한을 부여한다.
+`jenkins` 유저가 sudo 명령을 실행하려면 권한이 필요하다. jenkins 유저에게 sudo 권한을 주는 것이 바람직하진 않다. 그러나 빠르고 간단하게 CI 환경을 구성할 수 있고, 문제 소지가 있는 명령을 수행하지 않으므로 sudo 권한을 부여한다.  
+
+방법1.
+`/etc/sudoers` 설정 변경
 ```bash
-blah blah
+sudo vim /etc/sudoers
 ```
+# User privilege specification
+root    ALL=(ALL:ALL) ALL
+jenkins ALL=(ALL:ALL) NOPASSWD: ALL
+```
+
+방법2.
+유저 그룹에 jenkins를 추가한다.
+```
+usermod -a -G ubuntu jenkins
+```
+> usermod -a -G GROUP_NAME USER_NAME
+
 
 ### 프로젝트 디렉토리
 프로젝트 경로는 `/home/ubuntu/stardium`이다. 
@@ -65,3 +80,15 @@ $APP_DIR/deploy.sh
 [공식문서](https://developer.github.com/webhooks/)
 
 ## deploy.sh
+```
+APP_PID=`sudo lsof -i :8080 | awk 'NR == 2 {print $2}'`
+echo running pid of stardium:
+echo $APP_PID
+kill $APP_PID
+
+cd /home/ubuntu/stardium
+git pull
+
+./gradlew clean build
+java -jar -Dserver.port=8080 build/libs/stardium-0.0.1-SNAPSHOT.jar &
+```
